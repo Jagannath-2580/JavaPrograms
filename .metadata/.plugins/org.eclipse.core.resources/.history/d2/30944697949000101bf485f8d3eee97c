@@ -1,0 +1,9 @@
+package com.hk;
+import java.util.Scanner;
+
+public class PalindromeSimple {
+	public static void main(String[] args) {
+		
+	}
+
+}

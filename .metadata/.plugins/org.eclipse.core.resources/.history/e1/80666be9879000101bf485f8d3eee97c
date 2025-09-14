@@ -1,0 +1,15 @@
+package com.hk;
+
+public class CompareEquals {
+    
+    public static void main(String[] args) {
+        //String s1 = new String("Java");
+        //String s2 = new String("Java");
+    	
+    	Integer s1=10;
+    	Integer s2=10;
+
+        System.out.println(s1 == s2);      // false (different objects in heap)
+        System.out.println(s1.equals(s2)); // true  (same content)
+    }
+}

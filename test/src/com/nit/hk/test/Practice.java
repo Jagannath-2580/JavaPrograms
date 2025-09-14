@@ -1,0 +1,16 @@
+package com.nit.hk.test;
+
+public class Practice {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		int[] arr={1,2,3,4,5};
+		
+		for(int a:arr)
+		{
+			System.out.println(a);
+		}
+	}
+
+}
